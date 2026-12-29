@@ -1,6 +1,6 @@
 # polymorf studio
 
-Digital studio for a piece of your own. The first piece is a beaded jacket in live 3D. Start from a copy of a store jacket, change the collar, front, bands, beads and sizes, then get the cutting scheme and a shopping list for beads, fabric and thread.
+Digital studio for a piece of your own. The first piece is a beaded jacket in live 3D. Start from a copy of a store jacket, change the collar, front, bands, beads and sizes, then get the cutting scheme, sewing steps and a shopping list for beads, fabric and thread.
 
 **Open it:** https://tsvetvalentina-debug.github.io/polymorf-studio/
 
