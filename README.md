@@ -1,6 +1,6 @@
-# Collar & Bead
+# polymorf
 
-A beaded jacket in live 3D. Turn it, and change the collar, zip, bead colour and sizes.
+Digital studio for a piece of your own. The first piece is a beaded jacket in live 3D. Turn it, and change the collar, zip, bead colour and sizes.
 
 **Open it:** https://tsvetvalentina-debug.github.io/beaded-jacket/
 
